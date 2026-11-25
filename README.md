@@ -1,8 +1,7 @@
 # 🚀 AMONG US - PROYECTO FINAL
 
-¡Hola Farid! Este es mi proyecto de fin de trimestre para la clase de Programación. Es una versión del Among Us pero para jugar en la terminal.
-La verdad espero que te guste, creo que ha sido de los proyectos mas retadores que hemos tenido. 
-NOTA: Seguimos al pie de la letra el PDF, sin embargo revisa todo con calma para que puedas darnos un feedback mas honesto y real
+Este es mi proyecto de fin de trimestre de Programación. Es una versión del Among Us pero para jugar en la terminal.
+Ha sido de los proyectos mas retadores que hemos tenido.
 
 ## 🛠️ ¿Qué usamos para hacerlo?
 * **Java 17**: Este es el lenguaje principal.

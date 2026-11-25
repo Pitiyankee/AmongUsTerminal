@@ -1,5 +1,5 @@
 // ¡Listo Carlos! Como ya subiste tus archivos, ya puedo activar todo
-// sin que Farid vea errores rojos en mi pantalla.
+// sin errores rojos en mi pantalla.
 public class Impostor extends Tripulante implements Saboteable {
 
     public Impostor(String nombre) {

@@ -1,11 +1,11 @@
 /**
  * Carlos, esta es la clase madre. 
- * He añadido 'implements Trabajable, Votable' para cumplir con lo que 
- * Farid puso en el diagrama de clases del PDF.
+ * He añadido 'implements Trabajable, Votable' para cumplir con el 
+ * diagrama de clases.
  */
 public abstract class Tripulante implements Trabajable, Votable {
 
-    // Atributos obligatorios segun el PDF
+    // Atributos obligatorios
     private int id;
     private String nombre;
     private String rol;
@@ -18,7 +18,7 @@ public abstract class Tripulante implements Trabajable, Votable {
         this.vivo = true;
     }
 
-    // Getters y Setters que pide farid
+    // Getters y Setters
     public int getId() {
         return id;
     }
@@ -69,7 +69,7 @@ public abstract class Tripulante implements Trabajable, Votable {
     // Metodo abstracto que cada rol (Ingeniero, Medico, etc, etc etc.) hara a su manera
     public abstract void habilidadEspecial();
 
-    // Representacion de los string que tambien farid pide (revisalos en el PDF)
+    // Representacion de los string (revisalos)
     @Override
     public String toString() {
         String estado = vivo ? "VIVO" : "ELIMINADO";

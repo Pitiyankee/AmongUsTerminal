@@ -12,7 +12,7 @@ public class Medico extends Tripulante {
         System.out.println("Puedo revisar a alguien para ver si es el impostor.");
     }
 
-    // aqui reviso a otro jugador. Farid pidio que diga si es impostor o no
+    // aqui reviso a otro jugador. debe decir si es impostor o no
     public void examinar(Tripulante sospechoso) {
         if (sospechoso.getRol().equals("impostor")) {
             System.out.println("¡Cuidado! " + sospechoso.getNombre() + " ES EL IMPOSTOR!");

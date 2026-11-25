@@ -10,7 +10,7 @@ public class Capitan extends Tripulante {
         System.out.println("Puedo llamar a todos para votar super rapido.");
     }
 
-    // Nota para Carlos: Farid dice que esto llama a la votacion de la nave.
+    // Nota para Carlos: esto llama a la votacion de la nave.
     // OJO: Le quite la variable Nave por ahora para que no me de error rojo porque tu no has creado esa clase todavia.
     // Cuando la crees, le quitamos las dos barritas (//)
     public void convocarVotacion(/*Nave nave*/) {

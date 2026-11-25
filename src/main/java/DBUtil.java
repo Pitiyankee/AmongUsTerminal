@@ -3,7 +3,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 // Carlos, esta es la clase que concentra la conexion de todo
-// Farid la pide para no tener que repetir el usuario y la clave en todos lados.
+// Sirve para no tener que repetir el usuario y la clave en todos lados.
 public class DBUtil {
     // La direccion de la base de datos que creamos en el script.sql
     private static final String DB_URL = "jdbc:mysql://localhost:3306/nave_espacial";

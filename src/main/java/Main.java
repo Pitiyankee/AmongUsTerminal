@@ -39,7 +39,7 @@ public class Main {
             else lista.add(new Medico(nombres.get(i)));
         }
 
-        // Metemos las salas minimas que pide Farid
+        // Metemos las salas minimas
         ArrayList<Sala> salas = new ArrayList<>();
         String[] nombresSalas = {"Reactor", "Cafeteria", "Navegacion", "Electricidad", "Armamento", "Comunicaciones"};
         for (String s : nombresSalas) salas.add(new Sala(s));

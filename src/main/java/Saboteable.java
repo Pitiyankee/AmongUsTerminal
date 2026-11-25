@@ -1,4 +1,4 @@
-// Pedro, bro, aqui te dejo la interfaz que pidio Farid.
+// Pedro, bro, aqui te dejo la interfaz.
 // ahora ya no te dara error cuando le quites las barritas // a tu codigo en tu PC.
 public interface Saboteable {
 

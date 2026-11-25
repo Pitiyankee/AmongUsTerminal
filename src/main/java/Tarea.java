@@ -4,7 +4,7 @@
  * y quien la tiene asignada.
  */
 public class Tarea {
-    // Atributos obligatorios segun el PDF
+    // Atributos obligatorios
     private int id;
     private String descripcion;
     private boolean completada;

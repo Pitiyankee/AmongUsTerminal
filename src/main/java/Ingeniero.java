@@ -6,7 +6,7 @@ public class Ingeniero extends Tripulante {
         super(nombre, "ingeniero");
     }
 
-    // Farid nos pide que pongamos que hace cada uno, esto solo imprime texto en la pantalla negra
+    // Aqui se explica que hace cada uno, esto solo imprime texto en la pantalla negra
     @Override
     public void habilidadEspecial() {
         System.out.println("Puedo reparar las salas rotas!");
