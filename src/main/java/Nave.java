@@ -12,7 +12,7 @@ public class Nave {
         this.tareas = new ArrayList<>();
     }
 
-    // Metodo para borrar la terminal (Requisito de la Pág 5)
+    // Método para borrar la terminal
     public void limpiarPantalla() {
         System.out.print("\033[H\033[2J");
         System.out.flush();
@@ -22,7 +22,7 @@ public class Nave {
         this.tareas.add(t);
     }
 
-    // Reviso si ganaron los buenos (Pág 5 y 19)
+    // Reviso si ganaron los buenos
     public boolean verificarVictoriaTripulantes() {
         // Victoria si todas las tareas estan al 100%
         boolean tareasListas = !tareas.isEmpty() && tareas.stream().allMatch(Tarea::isCompletada);

@@ -2,7 +2,7 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
 
-// Carlitos, aquí hago la clase que va a guardar las salas en la base de datos.
+// DAO que guarda las salas en la base de datos.
 // Usamos el modelo DAO para mantener el orden, así que esta clase solo sirve para eso.
 public class SalaDAO {
 
@@ -14,7 +14,7 @@ public class SalaDAO {
         this.conexion = conexion;
     }
 
-    // Carlos, este es el método para meter una sala nueva en la tabla
+    // Inserta una sala nueva en la tabla
     public void guardarSala(Sala sala) {
         // Aquí escribo el comando en SQL tal cual se escribe en SQL.
         // Los signos de interrogación son los huecos vacíos que voy a rellenar abajo.

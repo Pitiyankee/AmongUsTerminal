@@ -1,5 +1,5 @@
 /**
- * Carlos, aqui te dejo las clases que representa las misiones de la nave.
+ * Representa las misiones de la nave.
  * El diagrama UML dice que cada tarea necesita saber en que sala se hace
  * y quien la tiene asignada.
  */

@@ -1,5 +1,4 @@
-// ¡Listo Carlos! Como ya subiste tus archivos, ya puedo activar todo
-// sin errores rojos en mi pantalla.
+// El impostor: un tripulante que además puede sabotear.
 public class Impostor extends Tripulante implements Saboteable {
 
     public Impostor(String nombre) {

@@ -12,7 +12,7 @@ public class TripulanteDAO {
         this.conexion = conexion;
     }
 
-    // Carlos, con este método guardamos al jugador (sea médico, impostor, etc.) en la tabla
+    // Guarda al jugador (sea médico, impostor, etc.) en la tabla
     public void guardarTripulante(Tripulante tripulante) {
         // El comando SQL para insertar al jugador. Tres huecos: nombre, rol y si está vivo.
         String sql = "INSERT INTO tripulantes (nombre, rol, vivo) VALUES (?, ?, ?)";

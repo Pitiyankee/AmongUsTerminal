@@ -1,4 +1,4 @@
-// Carlos, bro, aqui hago al ingeniero que hereda del molde Tripulante que hice antes
+// El ingeniero: hereda de la clase Tripulante
 public class Ingeniero extends Tripulante {
 
     // constructor facilito: le paso el nombre y ya le clavo el rol de ingeniero para no liarme

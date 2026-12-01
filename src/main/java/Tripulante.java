@@ -1,5 +1,5 @@
 /**
- * Carlos, esta es la clase madre. 
+ * Clase madre de todos los tripulantes.
  * He añadido 'implements Trabajable, Votable' para cumplir con el 
  * diagrama de clases.
  */
